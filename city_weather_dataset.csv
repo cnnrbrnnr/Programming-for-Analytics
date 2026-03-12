@@ -1,0 +1,11 @@
+city,temperature_f,humidity_percent,wind_speed_mph
+New York,70.14,68,6.91
+Los Angeles,68.92,74,17.27
+Chicago,71.87,77,3.85
+Houston,82.44,54,9.22
+Phoenix,86.77,37,1.59
+Philadelphia,69.15,84,4.61
+Dallas,78.35,54,3.44
+Seattle,61.12,87,10.0
+Denver,59.61,73,5.01
+Boston,64.81,69,1.99

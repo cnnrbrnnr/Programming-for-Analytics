@@ -1,0 +1,21 @@
+city,temperature_f,humidity_percent,wind_speed_mph
+New York,70.14,68,6.91
+Los Angeles,68.92,74,17.27
+Chicago,71.87,77,3.85
+Houston,82.44,54,9.22
+Phoenix,86.77,37,1.59
+Philadelphia,69.15,84,4.61
+San Antonio,80.47,44,3.44
+San Diego,69.73,79,10.36
+Dallas,78.35,54,3.44
+Austin,79.99,45,1.01
+San Jose,70.52,61,9.22
+Jacksonville,77.22,86,18.41
+Fort Worth,78.03,50,6.91
+Columbus,73.44,54,9.22
+Charlotte,66.43,96,12.66
+San Francisco,65.93,73,11.99
+Indianapolis,73.11,60,6.91
+Seattle,61.12,87,10.0
+Denver,59.61,73,5.01
+Boston,64.81,69,1.99
